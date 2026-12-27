@@ -1,0 +1,29 @@
+Artificial Intelligence (AI)
+
+Artificial Intelligence is a branch of computer science that focuses on creating machines that can perform tasks requiring human intelligence.
+
+Machine Learning
+
+Machine Learning is a subset of Artificial Intelligence. It allows computers to learn from data and improve their performance without being explicitly programmed.
+
+Deep Learning
+
+Deep Learning is a subset of Machine Learning that uses artificial neural networks to learn complex patterns from large amounts of data.
+
+Natural Language Processing
+
+Natural Language Processing (NLP) is a field of AI that helps computers understand, interpret, and generate human language.
+
+Retrieval Augmented Generation (RAG)
+
+RAG stands for Retrieval Augmented Generation. It is a technique that combines information retrieval with Large Language Models (LLMs).
+
+RAG retrieves relevant information from external documents and provides that information to an LLM to generate accurate and context-aware answers.
+
+ChromaDB
+
+ChromaDB is an open-source vector database used to store and retrieve vector embeddings. It helps RAG applications find relevant information based on semantic similarity.
+
+Large Language Models
+
+Large Language Models (LLMs) are AI models trained on large amounts of text data. Examples include GPT models from OpenAI and Gemini models from Google.

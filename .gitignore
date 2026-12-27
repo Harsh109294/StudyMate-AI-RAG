@@ -1,0 +1,28 @@
+
+# API keys and environment variables
+.env
+.env.*
+
+# Python virtual environment
+.venv/
+venv/
+
+# ChromaDB database
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+

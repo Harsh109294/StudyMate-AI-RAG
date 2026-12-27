@@ -1,0 +1,82 @@
+# LLM Providers
+openai
+google-genai
+
+# LangChain Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-openai
+langchain-google-genai
+langchain-chroma
+
+# Vector Database
+chromadb
+
+# Embeddings and NLP
+sentence-transformers
+transformers
+tokenizers
+tiktoken
+rank-bm25
+
+# Document Processing
+pypdf
+python-docx
+python-pptx
+openpyxl
+beautifulsoup4
+lxml
+markdown
+unstructured
+
+# Backend and API
+fastapi
+uvicorn
+python-multipart
+
+# Frontend
+streamlit
+
+# Configuration and Environment
+python-dotenv
+pydantic
+pydantic-settings
+
+# HTTP Requests
+requests
+httpx
+aiofiles
+
+# RAG Evaluation
+ragas
+deepeval
+
+# Monitoring and Tracing
+langsmith
+
+# Data Processing
+numpy
+pandas
+
+# Utilities
+tqdm
+tenacity
+loguru
+
+# Testing and Development
+pytest
+ipykernel
+
+# Machine Learning
+torch
+
+# OCR
+pytesseract
+pillow
+
+# Alternative Vector Databases
+faiss-cpu
+qdrant-client
+pinecone-client
